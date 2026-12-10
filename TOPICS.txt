@@ -1,0 +1,16 @@
+rainbow-six-siege
+rainbow-six-siege-windows
+rainbow-six-siege-offline
+rainbow-six-siege-tool
+rainbow-six-windows
+rainbow-six-offline
+rainbow-six-tool
+sensitivity-converter
+aim-settings
+r6-tools
+rainbow-six-siege-save-editor
+rainbow-six-siege-config-editor
+rainbow-six-siege-profile-manager
+rainbow-six-siege-sensitivity
+r6-siege-sensitivity-converter
+rainbow-six-siege-cross-game
